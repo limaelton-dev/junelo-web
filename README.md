@@ -1,5 +1,6 @@
 # Junelo — Web
 
+
 Aplicação Web em Next.js, com foco em celulares. Repositórios: [Web](https://github.com/limaelton-dev/junelo-web) e [API](https://github.com/limaelton-dev/junelo-api). API REST e regras de negócio têm repositório próprio.
 
 ## Documentação oficial
